@@ -1,0 +1,7 @@
+.venv/
+.claude/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+*.csv
+test.ipynb
